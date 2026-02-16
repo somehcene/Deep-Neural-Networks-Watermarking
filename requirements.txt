@@ -1,0 +1,7 @@
+torch
+torchvision
+pyyaml
+tqdm
+numpy
+scikit-learn
+matplotlib

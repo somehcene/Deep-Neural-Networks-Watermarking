@@ -1,0 +1,28 @@
+run_name: "cifar10_vgg_clean"
+seed: 1337
+device: "auto"
+
+dataset:
+  name: "cifar10"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+model:
+  name: "vgg16_bn"
+  num_classes: 10
+
+optim:
+  lr: 0.01
+  momentum: 0.9
+  weight_decay: 0.0005
+
+
+train:
+  epochs: 20
+  scheduler: "multistep"
+  milestones: [40, 60, 70]
+  gamma: 0.2
+
+checkpoint:
+  dir: "./outputs/runs"

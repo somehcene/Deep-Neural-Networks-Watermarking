@@ -1,0 +1,39 @@
+run_name: "cifar10_vgg_wm"
+seed: 1337
+device: "auto"
+
+dataset:
+  name: "cifar10"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+watermark:
+  enabled: true
+  trigger_count: 100
+  trigger_type: "gaussian"
+  target_mode: "random_wrong"
+  mix_k: 16
+  alpha: 1.0
+  freeze_features: false
+  commit_hash: "sha256"
+  commit_out: "./outputs/runs/cifar10_vgg_wm/commitments.json"
+
+model:
+  name: "vgg16_bn"
+  num_classes: 10
+
+optim:
+  lr: 0.0005
+  momentum: 0.9
+  weight_decay: 0.0005
+
+train:
+  epochs: 5
+  scheduler: "multistep"
+  milestones: [3, 4]
+  gamma: 0.2
+
+checkpoint:
+  dir: "./outputs/runs"
+  resume: "./outputs/runs/cifar10_vgg_clean/best.pt"
