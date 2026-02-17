@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Neural Network Watermarking (Black-Box) — CIFAR-10 / VGG16-BN
 
 This repository implements a black-box watermarking pipeline for deep neural networks using a backdoor/trigger-set approach inspired by Adi et al. (USENIX Security 2018). Ownership is verified with query-only access by measuring accuracy on a secret trigger set. The project also evaluates robustness against common removal attempts (fine-tuning and pruning).
@@ -143,6 +143,7 @@ From one run (CIFAR-10 / VGG16-BN):
 
 - Y. Adi, C. Baum, M. Cissé, B. Pinkas, J. Keshet. “Turning Your Weakness into a Strength: Watermarking Deep Neural Networks by Backdooring.” USENIX Security, 2018.
 - Y. Uchida, Y. Nagai, S. Sakazawa, S. Satoh. “Embedding Watermarks into Deep Neural Networks.” ICMR, 2017.
+
 =======
 # Neural Network Watermarking (Black-Box) — CIFAR-10 / VGG16-BN
 
@@ -288,4 +289,3 @@ From one run (CIFAR-10 / VGG16-BN):
 
 - Y. Adi, C. Baum, M. Cissé, B. Pinkas, J. Keshet. “Turning Your Weakness into a Strength: Watermarking Deep Neural Networks by Backdooring.” USENIX Security, 2018.
 - Y. Uchida, Y. Nagai, S. Sakazawa, S. Satoh. “Embedding Watermarks into Deep Neural Networks.” ICMR, 2017.
->>>>>>> f8ea8ad (Update report + notebook)
